@@ -1,27 +1,17 @@
 # Fernando Injoque
 
-Software engineer and researcher. I build infrastructure for climate tech and scientific computing.
+I'm a software engineering student from Lima, Peru, spending this year as a visiting undergraduate researcher at Purdue. I mostly work on backends, HPC tooling and the tests that keep them working.
 
-My work focuses on backend architecture, data pipelines, and distributed systems. I turn raw technical data into usable tools for financial and scientific applications.
+At Purdue I build ARCADE, a science gateway that lets researchers run simulations on the university's clusters from a browser, and I'm refactoring the Purdue Quantum Code Library so many independent sessions can run in one process. Both are private to the lab.
 
-## Current Work
+Back home I volunteer on AYNI, an offline tablet app for children with autism at therapy centers in Lima. Before Purdue I spent almost two years building full-stack platforms at SeaBridge Sustainability.
 
-- **Purdue University ECE:** Visiting research intern in computational nanotechnology. I write scalable code and build data infrastructure for semiconductor simulation.
-- **SeaBridge Sustainability:** Lead engineer for the SeaBridge platform. I build retrieval systems and data pipelines for corporate sustainability reporting.
-
-## Research
-
-- Contributing Editor, *The Little Book of Nature Business* (Global Canopy and Cornell Atkinson, 2026).
-
-## Stack
+The pinned repos below are things I build on my own time.
 
 ```text
-TypeScript · Python · C++ · Java · SQL
-Next.js · React · FastAPI · Node.js
-Supabase · PostgreSQL · MongoDB · Docker
-GHG Protocol · GRESB · TNFD · GBF
+C++ · Python · TypeScript · Java · Kotlin · SQL
+MPI · Slurm · PETSc · pytest · Valgrind · gdb
+React · Next.js · FastAPI · Flutter · PostgreSQL · Docker · AWS
 ```
 
-## Contact
-
-[injoque.dev](https://injoque.dev) · [linkedin.com/in/ferinjoque](https://linkedin.com/in/ferinjoque) · collab@injoque.dev
+[injoque.dev](https://injoque.dev) · [LinkedIn](https://linkedin.com/in/ferinjoque) · collab@injoque.dev
